@@ -1,0 +1,24 @@
+{
+  "id": "abskwondo",
+  "name": "Abskwondo",
+  "description": "Native offline image metadata inspector and cleaner with Qt and GTK frontends.",
+  "component_kind": "extension",
+  "extensions": [],
+  "portable_command": [
+    "main.py"
+  ],
+  "icon": "abskwondo/assets/hicolor/256x256/apps/abskwondo.png",
+  "version": "0.1.4",
+  "publisher": "brunonlinespace",
+  "publisher_id": "brunonlinespace",
+  "desktop_id": "abskwondo",
+  "tagline": "Knock out metadata",
+  "capabilities": {
+    "routing": false,
+    "open": false,
+    "create": false
+  },
+  "appstream_id": "io.github.brunonlinespace.Abskwondo",
+  "repository": "https://github.com/pythoine/abskwondo",
+  "license": "GPL-3.0-only"
+}

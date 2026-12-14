@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abskwondo"
+version = "0.1.4"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+description = "Local image metadata inspector and cleaner with native Qt and GTK interfaces"
+requires-python = ">=3.11"
+dependencies = ["Pillow>=10"]
+
+[project.urls]
+Repository = "https://github.com/pythoine/abskwondo"
+
+[project.optional-dependencies]
+qt = ["PySide6>=6.6"]
+
+[project.scripts]
+abskwondo-qt = "abskwondo.qt_gui:main"
+abskwondo-gtk = "abskwondo.gtk_gui:main"
+
+[tool.setuptools.packages.find]
+include = ["abskwondo*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+abskwondo = ["assets/branding/*.png", "assets/hicolor/*/apps/*.png", "docs/README.md"]
